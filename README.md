@@ -1,16 +1,31 @@
-## Hi there 👋
+<a href="https://github.com/Code-Alnaja7/engineering-lab"><img src="https://github.com/Code-Alnaja7/engineering-lab/raw/main/media/banner.png" alt="كود النجاح | الهندسة من المحاضرة للمشروع" width="100%"></a>
 
-<!--
-**Code-Alnaja7/Code-Alnaja7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div dir="rtl" align="right">
 
-Here are some ideas to get you started:
+## شفت التجربة بالفيديو؟ جرّبها بإيدك
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+إحنا **كود النجاح**، بنشرح مواد الهندسة بالعربي لطلاب الجامعات في الأردن. هون بتلاقي ملفات الفيديوهات مجانًا، من أول دائرة على المحاكي لحدّ مشروعك على الطاولة.
+
+**[افتح كل مشاريع المختبر](https://github.com/Code-Alnaja7/engineering-lab#مختبر-كود-النجاح)**　·　[أول مرة على GitHub؟ ابدأ من هون](https://github.com/Code-Alnaja7/engineering-lab/tree/main/github-guide)
+
+### شو حاب تجرّب اليوم؟
+
+**[روبوت فرز الألوان](https://github.com/Code-Alnaja7/engineering-lab/tree/main/sorter)**　·　كيف بيوجّه الروبوت القطعة الزرقا للصندوق الصح؟ شوف قائمة القطع والتوصيلات والكود وجرّب المحاكاة.
+
+**[مختبر الموبايل](https://github.com/Code-Alnaja7/engineering-lab/tree/main/phyphox)**　·　معك تلفونين؟ قِس سرعة الصوت بتصفيقتين واحسب النتيجة بملف الإكسل.
+
+**[دوائر كهربائية](https://github.com/Code-Alnaja7/engineering-lab/tree/main/circuits)**　·　أي لمبة رح تضوي أكتر؟ توقّع الجواب، غيّر التوصيلة وشوف شو بصير.
+
+**[حسّاس الاصطفاف](https://github.com/Code-Alnaja7/engineering-lab/tree/main/parking)**　·　برمج الصفّارة بالأردوينو وجرّب كيف بتقصر الفترة بين كل صفّارتين لما تقرّب من الحيط.
+
+### من التجربة للتقرير
+
+[رتّب نتائجك بمسوّدة بحث](https://github.com/Code-Alnaja7/engineering-lab/tree/main/paper-orchestra)　·　[شغّل نموذج ذكاء اصطناعي بدون إنترنت](https://github.com/Code-Alnaja7/engineering-lab/tree/main/local-ai)
+
+---
+
+**بدك مساعدة بمادة؟** ابعتلنا اسم المادة والموضوع اللي واقف معك على [إنستغرام](https://www.instagram.com/code.alnaja7/).
+
+[فيديوهاتنا على يوتيوب](https://www.youtube.com/@Code.Alnaja7/shorts)　·　[صفحتنا على فيسبوك](https://www.facebook.com/profile.php?id=61595700290584)
+
+</div>
